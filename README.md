@@ -66,4 +66,3 @@ Graph: add vertices → add edges → display adjacency list
 Author
 
 Malek Karoui – Computer Science Student
-GitHub
